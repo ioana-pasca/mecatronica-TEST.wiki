@@ -1,5 +1,1 @@
-
-
-ioana@DASH-F15:~$ git config --global -l
-user.email=ic.pasca.2021@alumnos.urjc.es
-user.name=Ioana Carmen Pasca
+En este repositorio estaré llevando a cabo mi cuaderno de bitácora para la asignatura de mecatrónica impartida por [Juan González Gómez](https://www.youtube.com/watch?v=GjGOLWyP6zo)
