@@ -1,1 +1,0 @@
-Este es el repo que he hecho de práctica para la primera clase, el resto de pruebas están en el repo.
