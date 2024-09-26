@@ -1,3 +1,1 @@
-ioana@DASH-F15:~$ git config --global -l
-user.email=ic.pasca.2021@alumnos.urjc.es
-user.name=Ioana Carmen Pasca
+Este es el repo que he hecho de práctica para la primera clase, el resto de pruebas están en el repo.
